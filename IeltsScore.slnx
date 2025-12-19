@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="IeltsScore.Application/IeltsScore.Application.csproj" />
+  <Project Path="IeltsScore.Client/IeltsScore.Client.csproj" />
+  <Project Path="IeltsScore.Domain/IeltsScore.Domain.csproj" />
+</Solution>
