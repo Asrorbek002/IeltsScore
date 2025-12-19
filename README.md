@@ -1,5 +1,6 @@
 # **IELTS Score Calculator 🎯**
-https://demo.gif <!-- Bu joyga demo gif qo'yishingiz mumkin -->
+![Gif](https://github.com/user-attachments/assets/35b2fbbc-84c0-4191-854b-c6cfd7ad4027)
+
 ---
 
 ---
