@@ -8,6 +8,7 @@ class Program
         Console.ForegroundColor = ConsoleColor.Cyan;
         Console.WriteLine("=== IELTS SCORE CALCULATOR ===");
         Console.ResetColor();
+        Console.WriteLine("To`plagan ballaririzni kiriting:");
 
         IeltsResult result = new IeltsResult
         {
